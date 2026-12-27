@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jasaniyash149_glitch.twa",
+        "sha256_cert_fingerprints": ["11:AF:30:73:FA:D0:06:3F:DD:B3:B0:1A:2F:6A:B6:CD:FD:69:D5:3C:E0:08:80:C4:67:93:D1:8B:E6:9E:2C:3E"]
+      }
+    }]
